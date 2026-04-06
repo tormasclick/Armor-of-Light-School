@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Armor of Light School | Flexible Christ-Centered Hybrid Education Kenya</title>
+    <meta name="description" content="Armor of Light School offers flexible hybrid education — online schooling, homeschooling support, tutoring, exam preparation (KCSE, IGCSE), and programs for athletes and adults in Kenya.">
+    <meta name="keywords" content="Online School Kenya, Homeschooling Programs Kenya, KCSE Exam Preparation, IGCSE Tutoring, Hybrid Learning School, School for Athletes Kenya, Adult Education Programs, Special Education School Kenya" />
+    <meta name="author" content="Armor of Light School" />
+    <link rel="canonical" href="https://armoroflightschool.com" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://armoroflightschool.com" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Armor of Light School",
+      "description": "Flexible Christ-Centered hybrid education institution in Kenya.",
+      "url": "https://armoroflightschool.com",
+      "telephone": "+254743085711",
+      "founder": { "@type": "Person", "name": "Ezekiel (John) Oima" },
+      "address": { "@type": "PostalAddress", "addressCountry": "KE" }
+    }
+    </script>
+    <meta property="og:title" content="Armor of Light School | Flexible Christ-Centered Hybrid Education Kenya">
+  <meta name="twitter:title" content="Armor of Light School | Flexible Christ-Centered Hybrid Education Kenya">
+  <meta property="og:description" content="Armor of Light School offers flexible hybrid education — online schooling, homeschooling support, tutoring, exam preparation (KCSE, IGCSE), and programs for athletes and adults in Kenya.">
+  <meta name="twitter:description" content="Armor of Light School offers flexible hybrid education — online schooling, homeschooling support, tutoring, exam preparation (KCSE, IGCSE), and programs for athletes and adults in Kenya.">
+  <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bd52da01-4792-4b41-bc73-eb11c9ae9b9a/id-preview-1f115705--a285ed36-0301-49d9-9f65-2f35c7ce4bc2.lovable.app-1775479983605.png">
+  <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bd52da01-4792-4b41-bc73-eb11c9ae9b9a/id-preview-1f115705--a285ed36-0301-49d9-9f65-2f35c7ce4bc2.lovable.app-1775479983605.png">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
